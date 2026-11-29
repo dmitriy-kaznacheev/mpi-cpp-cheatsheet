@@ -30,9 +30,7 @@ int main(int argc, char **argv) {
       return EXIT_FAILURE;
     }
 
-    auto [N, iters, verify] = *args;
-    (void)N;
-    (void)iters;
+    bool verify = args->verify;
 
     int recv_val = -1;
     ring_shift(rank, size, recv_val);

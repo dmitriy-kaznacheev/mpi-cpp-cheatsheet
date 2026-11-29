@@ -40,8 +40,9 @@ int main(int argc, char **argv) {
     if (!args) {
       return EXIT_FAILURE;
     }
-    auto [N, iters, verify] = *args;
-    (void)N;
+
+    int iters = args->iters;
+    bool verify = args->verify;
 
     int last_recv = -1;
     ring_persistent(rank, size, iters, last_recv);
