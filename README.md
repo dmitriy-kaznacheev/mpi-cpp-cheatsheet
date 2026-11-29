@@ -31,8 +31,9 @@
 - [`common/`](examples/common/) — общий код (`MpiEnvironment`, парсер, `block_for`)
 - [`04_persistent`](examples/04_persistent/README.md) — кольцевой сдвиг на `Send_init`/`Startall`
 - [`05_topo`](examples/05_topo/README.md) — декартова топология (`Cart_create`/`Cart_shift`)
+- [`06_split`](examples/06_split/README.md) — подкоммуникаторы (`Comm_split`)
 
-Планируется: `06_tridiag` (прогонка), `07_split` (коммуникаторы).
+Планируется: `07_tridiag` (прогонка).
 
 ## Сборка
 
