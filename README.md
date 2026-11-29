@@ -30,8 +30,9 @@
 - [`03_ring`](examples/03_ring/README.md) — кольцевой сдвиг на `MPI_Isend`/`MPI_Irecv`
 - [`common/`](examples/common/) — общий код (`MpiEnvironment`, парсер, `block_for`)
 - [`04_persistent`](examples/04_persistent/README.md) — кольцевой сдвиг на `Send_init`/`Startall`
+- [`05_topo`](examples/05_topo/README.md) — декартова топология (`Cart_create`/`Cart_shift`)
 
-Планируется: `05_tridiag` (прогонка), `06_topo` (топологии), `07_split` (коммуникаторы).
+Планируется: `06_tridiag` (прогонка), `07_split` (коммуникаторы).
 
 ## Сборка
 
