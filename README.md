@@ -23,12 +23,12 @@
 
 ## Примеры
 
+- [`common/`](examples/common/) — общий код (`MpiEnvironment`, парсер, `block_for`)
 - [`01_hello`](examples/01_hello/README.md) — минимальная MPI-программа
 - [`02_matvec`](examples/02_matvec/README.md) — умножение матрицы на вектор:
   - `matvec_send` — на `MPI_Send`/`MPI_Recv`
   - `matvec` — на `MPI_Bcast`/`MPI_Scatterv`/`MPI_Gatherv`
 - [`03_ring`](examples/03_ring/README.md) — кольцевой сдвиг на `MPI_Isend`/`MPI_Irecv`
-- [`common/`](examples/common/) — общий код (`MpiEnvironment`, парсер, `block_for`)
 - [`04_persistent`](examples/04_persistent/README.md) — кольцевой сдвиг на `Send_init`/`Startall`
 - [`05_topo`](examples/05_topo/README.md) — декартова топология (`Cart_create`/`Cart_shift`)
 - [`06_split`](examples/06_split/README.md) — подкоммуникаторы (`Comm_split`)
