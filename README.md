@@ -20,6 +20,7 @@
 - [06 — Топологии](docs/06-topologies.md)
 - [07 — Коммуникаторы и группы](docs/07-communicators.md)
 - [08 — Подводные камни](docs/08-pitfalls.md)
+- [09 — Метод прогонки (метод Яненко)](docs/09-tridiag.md)
 
 ## Примеры
 
@@ -32,7 +33,7 @@
 - [`04_persistent`](examples/04_persistent/README.md) — кольцевой сдвиг на `Send_init`/`Startall`
 - [`05_topo`](examples/05_topo/README.md) — декартова топология (`Cart_create`/`Cart_shift`)
 - [`06_split`](examples/06_split/README.md) — подкоммуникаторы (`Comm_split`)
-- [`07_tridiag`](examples/07_tridiag/README.md) — параллельная прогонка (partition method, учебная)
+- [`07_tridiag`](examples/07_tridiag/README.md) — параллельная прогонка (метод Яненко)
 
 ## Сборка
 
